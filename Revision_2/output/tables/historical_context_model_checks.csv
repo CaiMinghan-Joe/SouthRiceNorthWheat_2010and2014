@@ -1,0 +1,6 @@
+model,scale,term,estimate,se,p,N,clusters
+H0_context,AME,rice10,-.0045005101366644,.0047018072,.33847275,15165,23
+H3_interaction,coefficient,exercise:c.edu_c#c.rice10,.0086193568156076,.015584648,.58021742,15165,23
+H3_interaction,AME_difference,P75_minus_P25,-.0012423926305214,.010347695,.90443194,15165,23
+H3_manuscript_coding,Wald,education_x_rice10,,,.58477598,15165,23
+H3_manuscript_coding,AME_difference,P75_minus_P25,-.0012456363715489,.010242081,.90320039,15165,23
