@@ -1,3 +1,4 @@
+* Export manuscript tables and verification results.
 * Export the tables and verification results.
 version 17.0
 clear all
