@@ -1,3 +1,4 @@
+* Fit baseline regression models.
 * Canonical baseline ID baseline-9e91decddf7a.
 melogit exercise i.provcd i.year || cid_wave:, vce(cluster provcd) nolog
 savecoef B0_null
