@@ -1,3 +1,4 @@
+* Run all Stata replication steps.
 ****************************************************
 * HSSC MANUSCRIPT REPLICATION
 ****************************************************
