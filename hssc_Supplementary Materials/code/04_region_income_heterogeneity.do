@@ -1,3 +1,4 @@
+* Test regional and income heterogeneity.
 * Pooled regional interaction: do not set region counterfactually while
 * keeping province FE fixed. Region main effect is absorbed by province FE.
 melogit exercise c.edu i.part#c.edu i.plants $C2 $FE2 || cid_wave:, vce(cluster provcd) nolog
