@@ -1,3 +1,4 @@
+* Decompose the North–South gap using Fairlie.
 * Run the Fairlie decomposition.
 version 17.0
 clear all
