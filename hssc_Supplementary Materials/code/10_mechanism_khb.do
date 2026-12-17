@@ -1,3 +1,4 @@
+* Examine the cognitive mechanism using KHB.
 * S3. KHB rescaling-adjusted nested-model decomposition with verified comparable
 * word and math algorithms; scores are standardized separately within each wave.
 * -----------------------------------------------------------------------------
