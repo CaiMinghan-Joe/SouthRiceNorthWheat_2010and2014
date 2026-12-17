@@ -1,3 +1,4 @@
+* Estimate IV-Probit models.
 * S2. Community-wave leave-one-out mean education instrument.
 * The instrument is constructed from every nonmissing education report in the
 * original-eligible rural file, before primary crop and complete-case filters.
