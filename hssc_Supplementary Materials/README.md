@@ -1,4 +1,4 @@
-# HSSC Revision 2 replication materials
+# HSSC replication materials
 
 This folder supports the revised manuscript *Historical Agricultural Context and Human
 Capital: North–South Differences in Physical Exercise Participation among Rural Chinese
