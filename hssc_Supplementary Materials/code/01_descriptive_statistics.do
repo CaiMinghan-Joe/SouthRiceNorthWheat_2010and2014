@@ -1,3 +1,4 @@
+* Summarize the analytical sample.
 * Estimate the main models.
 version 17.0
 clear all
