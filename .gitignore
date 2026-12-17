@@ -14,3 +14,5 @@ results/
 # Restricted CFPS-derived analysis datasets must remain local.
 /data/raw/SouthRiceNorthWheat_2010and2014.dta
 /Revision_1/data/HSSC_analysis_data_final.dta
+/hssc_Supplementary Materials/clean data.dta
+/hssc_Supplementary Materials/output/

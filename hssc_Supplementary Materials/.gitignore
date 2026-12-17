@@ -1,8 +1,0 @@
-# Survey microdata, model objects, and local logs
-*.dta
-*.ster
-*.log
-*.smcl
-/output/data/
-/output/estimates/
-/output/logs/

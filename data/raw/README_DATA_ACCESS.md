@@ -11,9 +11,8 @@ repository because it contained such records.
 ## Supplementary materials for the revised manuscript
 
 The [HSSC supplementary materials](../../hssc_Supplementary%20Materials/README.md)
-contain the Stata replication code, variable documentation, aggregate result
-tables, and public province-level historical indicators. The public folder
-does not contain individual-level CFPS data.
+provide the Stata replication do-file and the data access statement. The
+public folder does not contain individual-level CFPS data.
 
 The cleaned analytical dataset was submitted separately through the HSSC
 submission system as supplementary material for the manuscript. Access to
