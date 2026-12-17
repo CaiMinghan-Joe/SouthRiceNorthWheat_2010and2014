@@ -1,3 +1,4 @@
+* Fit historical-context models.
 
 forvalues k=0/2 {
     local ctx ""
