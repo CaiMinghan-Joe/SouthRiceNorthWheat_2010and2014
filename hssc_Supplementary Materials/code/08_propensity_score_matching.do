@@ -1,3 +1,4 @@
+* Run propensity-score matching.
 * Estimate the supplementary models.
 version 17.0
 clear all
