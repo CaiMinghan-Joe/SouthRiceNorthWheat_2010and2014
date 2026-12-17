@@ -1,3 +1,4 @@
+* Estimate the lagged two-wave model.
 * S4. Two-wave temporal-ordering check. The outcome is 2014 exercise; 2010
 * cognition and education enter with 2010 exercise and all 2010 controls.
 * This selective two-wave sample is not a causal mediation design.
