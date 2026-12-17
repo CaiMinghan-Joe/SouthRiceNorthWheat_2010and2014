@@ -1,3 +1,4 @@
+* Test age heterogeneity.
 * Estimate age-group heterogeneity.
 version 17.0
 clear all
