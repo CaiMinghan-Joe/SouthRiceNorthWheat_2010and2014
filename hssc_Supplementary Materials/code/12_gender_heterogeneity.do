@@ -1,3 +1,4 @@
+* Test gender heterogeneity.
 * Estimate gender heterogeneity.
 version 17.0
 clear all
