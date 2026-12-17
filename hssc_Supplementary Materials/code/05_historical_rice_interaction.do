@@ -1,3 +1,4 @@
+* Test the interaction between education and historical rice share.
 * Historical interaction is exploratory, schooling centered for rice main effect.
 logit exercise c.edu_c##c.rice10 i.plants $C2 c.ln_gdp_hist c.urban2000_10 i.year, vce(cluster provcd) nolog
 savecoef H3_interaction
