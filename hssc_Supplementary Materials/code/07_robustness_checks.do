@@ -1,3 +1,4 @@
+* Check robustness across samples and specifications.
 * Run the robustness checks.
 version 17.0
 clear all
