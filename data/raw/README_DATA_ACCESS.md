@@ -11,7 +11,7 @@ repository because it contained such records.
 ## Supplementary materials for the revised manuscript
 
 The [HSSC supplementary materials](../../hssc_Supplementary%20Materials/README.md)
-provide the Stata replication do-file and the data access statement. The
+provide the Stata replication do-files and the data access statement. The
 public folder does not contain individual-level CFPS data.
 
 The cleaned analytical dataset was submitted separately through the HSSC
